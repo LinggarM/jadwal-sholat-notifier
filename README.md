@@ -1,4 +1,4 @@
-# Jadwal Sholat Akurat
+# Jadwal Sholat & Pengingat
 
 Chrome extension Manifest V3 for displaying local prayer times, sunrise, Imsak, midnight, the final third of the night, a countdown, and optional prayer notifications.
 
